@@ -20,11 +20,19 @@ client=tweepy.Client(bearer_token=config.BEARER_TOKEN)
 
 query='yuna kim -is:retweet'
 
-response=client.search_recent_tweets(query=query)
+response=client.search_recent_tweets(query=query,expansions=['author_id'])
+
+users={u['id']:u for u in response.includes['users']}
 
 for tweet in response.data:
 
-    print(tweet.id)
+    if users[tweet.author_id]:
+
+        user=users[tweet.author_id]
+
+        print(tweet.id)
+
+        print(user.username)
 # Result
 ![image](https://user-images.githubusercontent.com/113315434/194598204-145c3c52-3a3e-41a1-a059-8dcd4c27b209.png)
 
