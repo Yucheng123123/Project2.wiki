@@ -1,5 +1,7 @@
 Welcome to the Project2! Here I want to show you how I tested Twitter APIs and I've added all the results for each test.
 
-[Search and Get Tweets from last 7 days](https://github.com/Yucheng123123/Project2/wiki/Search-tweets)
+[Search and Get Tweets from the last 7 days](https://github.com/Yucheng123123/Project2/wiki/Search-tweets)
 
 [Get Tweets Language](https://github.com/Yucheng123123/Project2/wiki/Get-the-language-of-a-tweet)
+
+[Get users who liked one tweet](https://github.com/Yucheng123123/Project2/wiki/Get-users-who-liked-one-tweet)
