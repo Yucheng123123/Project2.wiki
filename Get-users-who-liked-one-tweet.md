@@ -1,20 +1,18 @@
 This part is great. Usually whenever I want to check the users who liked a tweet, it's always very annoying because there are too many people who liked it. This section tests how to get all the users who have liked a tweet.
 # Test Program
-import tweepy import config
+_import tweepy_
 
-client=tweepy.Client(bearer_token=config.BEARER_TOKEN)
+_import config_
 
-#query='yuzuru -is:retweet'
+_client=tweepy.Client(bearer_token=config.BEARER_TOKEN)_
 
-#places={p['id']:p for p in response.includes['places']}
+_users=client.get_liking_users(id=config.TWEET_ID)_
 
-users=client.get_liking_users(id=config.TWEET_ID)
-
-for user in users.data:
+_for user in users.data:_
 
 _print(user.username)_
 # Result
-This section introduces the TWEET_ID, which is a unique ID identifier for each tweet.
+This section introduced TWEET_ID, which is a unique ID identifier for each tweet.
 
 ![194589508-b4e70a22-fcb7-4cd2-8d54-e92611710da4](https://user-images.githubusercontent.com/113315434/194592116-bbf05007-2393-427e-9aff-4437e792bb9a.png)
 
