@@ -11,6 +11,12 @@ _Token: The public part of the credential. It is often referred to as a username
 _Password: The private part of the credential. Usually referred to as the password or access code during authentication. (It's named **ACCESS_SECRET** here)_
 
 The name "**BEARER_TOKEN**" can be understood as "granting access to the holder of this token". Bearer tokens allowed me to have a more secure entry point for using the Twitter API.
+
+To get user IDs and usernames I found the _expansions_ in the Twitter API doc.
+
+![expansion](https://user-images.githubusercontent.com/113315434/194600823-ab1466f1-e569-4351-9787-b2a348cd881d.PNG)
+
+"author_id" was what needed to be added into parameters.
 # Test Program
 import tweepy
 
