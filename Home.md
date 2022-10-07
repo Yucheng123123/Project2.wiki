@@ -7,3 +7,5 @@ Welcome to the Project2! Here I want to show you how I tested Twitter APIs and I
 [Get users who liked one tweet](https://github.com/Yucheng123123/Project2/wiki/Get-users-who-liked-one-tweet)
 
 [Write a Tweet](https://github.com/Yucheng123123/Project2/wiki/Write-a-tweet)
+
+[Create a Poll](https://github.com/Yucheng123123/Project2/wiki/Create-a-poll)
