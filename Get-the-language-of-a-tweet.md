@@ -8,20 +8,15 @@ _import config_
 
 _client=tweepy.Client(bearer_token=config.BEARER_TOKEN)_
 
-_query='covid -is:retweet'_
+_query='yuzuru -is:retweet'_
 
-_response=client.search_recent_tweets(query=query,tweet_fields=['created_at','lang'],expansions=['author_id'])_
-
-_users={u['id']:u for u in response.includes['users']}_
+_response=client.search_recent_tweets(query=query,tweet_fields=['created_at','lang'])_
 
 _for tweet in response.data:_
-    _if users[tweet.author_id]:_
 
-        _user=users[tweet.author_id]_
+    _print(tweet.id)_
 
-        _print(tweet.id)_
-
-        _print(user.username)_
+    _print(tweet.lang)_
 # Result
 ![lang](https://user-images.githubusercontent.com/113315434/194601315-2b7cf5e7-0633-4fa9-b279-42bb5259bdb6.PNG)
 
